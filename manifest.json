@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Lorem Ipsum — fill inputs",
+  "version": "1.0.0",
+  "description": "Right-click any text field and insert Lorem ipsum dummy text.",
+  "permissions": ["contextMenus"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
