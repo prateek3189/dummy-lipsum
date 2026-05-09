@@ -47,7 +47,3 @@ The menu appears under the **editable** context (same class of targets Chrome us
 
 - Built‑in Chrome pages (`chrome://`, the Chrome Web Store, etc.) do not run extensions; try a normal website to test.
 - If the menu never appears, reload the extension and confirm you loaded the correct folder.
-
-## Publishing to the Chrome Web Store
-
-To distribute publicly, package a ZIP of **only** the contents of this `chrome-extension` folder (including `manifest.json`) and upload it in the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole). A one‑time developer registration fee applies.
